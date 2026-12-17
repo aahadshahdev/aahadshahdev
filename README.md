@@ -125,19 +125,6 @@ Experience developing practical applications using:
 
 ---
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aahadshahdev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aahadshahdev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aahadshahdev&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
-
----
-
 ### 🤝 Connect With Me
 
 <p align="center">
