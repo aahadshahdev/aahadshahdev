@@ -1,6 +1,6 @@
 <!-- ==================== HEADER BANNER ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0e75b6,100:38bdf8&height=200&section=header&text=Abdul%20Ahad%20Shah&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20.NET%20%26%20Angular%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Abdul%20Ahad%20Shah&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20.NET%20%26%20Angular%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner"/>
 </p>
 
 <!-- ==================== TYPING SUBTITLE ==================== -->
@@ -182,23 +182,23 @@
 
 <!-- ==================== FOOTER ==================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1500&color=94A3B8&center=true&vCenter=true&width=500&lines=Building+today.+Learning+every+day.+Creating+for+tomorrow." alt="Motto" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=4000&pause=1500&color=94A3B8&center=true&vCenter=true&width=700&lines=Building+today.+Learning+every+day.+Creating+for+tomorrow." alt="Motto" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdul-ahad-shah-a3b100241" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="38"/>
+    <img src="https://skillicons.dev/icons?i=linkedin" width="38" height="38" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:aahadshah90@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" height="38"/>
+    <img src="https://img.icons8.com/color/48/gmail-new.png" width="38" height="38" alt="Email"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/aahadshahdev">
-    <img src="https://skillicons.dev/icons?i=github" height="38"/>
+    <img src="https://skillicons.dev/icons?i=github" width="38" height="38" alt="GitHub"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0e75b6,100:38bdf8&height=110&section=footer" width="100%" alt="Footer Wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="Footer Wave"/>
 </p>
