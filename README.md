@@ -1,7 +1,3 @@
-<!-- ==================== HEADER BANNER ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Abdul%20Ahad%20Shah&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20.NET%20%26%20Angular%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner"/>
-</p>
 
 <!-- ==================== TYPING SUBTITLE ==================== -->
 <p align="center">
